@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/field-archive.png" alt="The Signal Archive: a luminous archive tower in a dark, otherworldly landscape" width="100%" />
+  <img src="./assets/field-banner.svg" alt="Aniket Mani — AI systems, retrieval, and backend engineering" width="100%" />
 </div>
 
 # Aniket Mani
