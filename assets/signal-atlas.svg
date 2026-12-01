@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-labelledby="title desc">
+  <title id="title">Signal Atlas — Aniket Mani</title>
+  <desc id="desc">An illustrated dark observatory with a signal waveform connecting four systems, representing applied AI, agentic workflows, and software engineering.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#0b0f17"/><stop offset=".55" stop-color="#111827"/><stop offset="1" stop-color="#17132a"/>
+    </linearGradient>
+    <linearGradient id="signal" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#63f5cb"/><stop offset=".52" stop-color="#85b8ff"/><stop offset="1" stop-color="#ba91ff"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#63f5cb" stop-opacity=".25"/><stop offset="1" stop-color="#63f5cb" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#a5b4fc" stroke-opacity=".07" stroke-width="1"/>
+    </pattern>
+    <filter id="soft"><feGaussianBlur stdDeviation="18"/></filter>
+  </defs>
+  <rect width="1200" height="420" rx="24" fill="url(#bg)"/>
+  <rect width="1200" height="420" rx="24" fill="url(#grid)"/>
+  <circle cx="920" cy="190" r="190" fill="url(#glow)" filter="url(#soft)"/>
+  <g fill="#d8e0f0" opacity=".75">
+    <circle cx="821" cy="81" r="1.7"/><circle cx="1072" cy="67" r="1.2"/><circle cx="1142" cy="143" r="1.5"/>
+    <circle cx="980" cy="99" r="1.1"/><circle cx="746" cy="148" r="1.2"/><circle cx="1110" cy="311" r="1.7"/>
+    <circle cx="879" cy="343" r="1.2"/><circle cx="1017" cy="362" r="1.5"/><circle cx="1152" cy="240" r="1.1"/>
+  </g>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" fill="#8793a8" font-size="11" letter-spacing="2">
+    <text x="64" y="58">FIELD NOTES / 001</text>
+    <text x="1136" y="58" text-anchor="end">AI × SYSTEMS</text>
+    <text x="64" y="377">TRICHY, INDIA</text>
+    <text x="1136" y="377" text-anchor="end">SIGNAL ATLAS · EST. 2026</text>
+  </g>
+  <path d="M62 81H1138" stroke="#b8c4d8" stroke-opacity=".16"/>
+  <text x="64" y="160" fill="#f4f7fb" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="57" font-weight="720" letter-spacing="-2">Aniket Mani</text>
+  <text x="67" y="204" fill="#bdc7d8" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="19" letter-spacing=".2">I build systems that turn messy signals</text>
+  <text x="67" y="232" fill="#bdc7d8" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="19" letter-spacing=".2">into useful decisions.</text>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="1.3">
+    <rect x="66" y="272" width="137" height="30" rx="15" fill="#63f5cb" fill-opacity=".10" stroke="#63f5cb" stroke-opacity=".38"/>
+    <text x="84" y="291" fill="#8bf6d6">APPLIED AI</text>
+    <rect x="212" y="272" width="181" height="30" rx="15" fill="#85b8ff" fill-opacity=".09" stroke="#85b8ff" stroke-opacity=".35"/>
+    <text x="231" y="291" fill="#a9ceff">AGENTIC SYSTEMS</text>
+    <rect x="402" y="272" width="169" height="30" rx="15" fill="#ba91ff" fill-opacity=".09" stroke="#ba91ff" stroke-opacity=".35"/>
+    <text x="422" y="291" fill="#c9aaff">ENGINEERING</text>
+  </g>
+  <g fill="none" stroke="url(#signal)" stroke-width="2">
+    <path d="M684 204H724l16-26 24 54 25-102 28 151 26-96 24 44 20-25h102" stroke-linecap="round" stroke-linejoin="round" opacity=".92">
+      <animate attributeName="stroke-dasharray" values="0 480;480 0" dur="3.2s" repeatCount="indefinite"/>
+    </path>
+    <path d="M724 204L777 112M818 281L854 230M906 204L962 204" stroke-opacity=".28" stroke-dasharray="3 6"/>
+    <circle cx="777" cy="112" r="8" fill="#0f1725" stroke="#63f5cb"/>
+    <circle cx="818" cy="281" r="8" fill="#0f1725" stroke="#85b8ff"/>
+    <circle cx="962" cy="204" r="8" fill="#0f1725" stroke="#ba91ff"/>
+    <circle cx="1040" cy="204" r="30" fill="#0b0f17" stroke="#63f5cb" stroke-opacity=".75"/>
+    <circle cx="1040" cy="204" r="42" stroke="#63f5cb" stroke-opacity=".22" stroke-dasharray="2 5">
+      <animate attributeName="r" values="38;48;38" dur="4s" repeatCount="indefinite"/>
+      <animate attributeName="stroke-opacity" values=".12;.4;.12" dur="4s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+  <g fill="#dce6f4" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="1">
+    <text x="777" y="94" text-anchor="middle">AGENTS</text>
+    <text x="818" y="312" text-anchor="middle">TOOLS</text>
+    <text x="962" y="188" text-anchor="middle">DATA</text>
+    <text x="1040" y="208" text-anchor="middle" fill="#8bf6d6">SIGNAL</text>
+  </g>
+  <path d="M64 342H1136" stroke="#b8c4d8" stroke-opacity=".16"/>
+</svg>
