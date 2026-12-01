@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/field-banner.svg" alt="Aniket Mani — AI systems, retrieval, and backend engineering" width="100%" />
+  <img src="./assets/field-archive.png" alt="The Signal Archive: a luminous archive tower in a dark, otherworldly landscape" width="100%" />
 </div>
 
 # Aniket Mani
@@ -10,7 +10,7 @@ MCA student at **NIT Tiruchirappalli**. I build AI and backend systems, especial
 
 [01 Research](#01--retrieval-under-the-microscope) &nbsp; / &nbsp; [02 Agent systems](#02--enterpriseops-ai) &nbsp; / &nbsp; [03 Network tooling](#03--netghost) &nbsp; / &nbsp; [04 ML foundations](#04--a-multilayer-perceptron-in-jax)
 
-<img src="./assets/signal-atlas.svg" alt="Four connected areas of work: research, agent systems, network tooling, and machine learning foundations" width="100%" />
+<img src="./assets/work-index.svg" alt="Four connected areas of work: research, agent systems, network tooling, and machine learning foundations" width="100%" />
 
 ## Dispatches / A short index of the work
 
